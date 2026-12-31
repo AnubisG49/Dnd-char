@@ -10,7 +10,9 @@ Siehe [Regelfragen](regelfragen.md).
 ## Grundausrüstung
 - Musikinstrument
 - Bild von Frau und Kind
-- 15 Goldstücke
+- 14 Goldstücke
+- 60 Silber
+- 0 Bronze
 - Auftrittskostüm
 
 Bei Auftritten erhält Nampfudel Kost und Übernachtung in einer Taverne.
@@ -19,7 +21,7 @@ Bei Auftritten erhält Nampfudel Kost und Übernachtung in einer Taverne.
 - Tintenflasche und Schreibfeder
 - 1 Lampe
 - 2 Flaschen Lampenöl
-- 5 Blatt Papier
+- 25 Blatt Papier
 - Parfümfläschchen
 - Siegellack mit Siegel
 - Seife
