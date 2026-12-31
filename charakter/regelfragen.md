@@ -3,7 +3,7 @@
 
 Vergleich mit D&D 5e (2014), Edition nicht bestätigt. Kampagnennotizen bleiben erhalten.
 
-- [ ] Handarmbrust normalerweise 1W6, leichte Armbrust 1W8.
+- [ ] Miniarmbrust: 1W8 Schaden laut Kampagnennotiz; genaue Waffenregeln bei Bedarf mit der Spielleitung klären.
 - [ ] Zwei bardische Zaubertricks angegeben, vier aufgelistet.
 - [ ] Zehn Zauber aufgelistet, normalerweise sechs bekannte auf Stufe 3.
 - [ ] CHA +2 ist nicht der gesamte Zauberangriffsbonus (+4); SG 12.
