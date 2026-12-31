@@ -13,7 +13,7 @@ Felsengnom, männlich, Mitte 180 Jahre, Conologist, Barde der Schule des Wissens
 | CHA | 15 | +2 |
 
 - HP: 18 (8 + 0 + 5 + 5).
-- RK: 12 laut Notiz (10 + 1; widersprüchlich).
+- RK: 12 (Lederrüstung: 11 + DEX-Modifikator 1).
 - Passive Wahrnehmung: 12.
 - Übungsbonus: +2.
 - Dunkelsicht: 18 m.
