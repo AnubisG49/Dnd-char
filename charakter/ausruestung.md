@@ -2,7 +2,6 @@
 [Start](../README.md) · [Charakterbogen](charakterbogen.md) · [Familie](hintergrund.md)
 
 ## Waffen und Rüstung
-- Kettenhemd (als leicht notiert)
 - Lederrüstung (leicht)
 - Handarmbrust / Miniarmbrust (1W8 laut Notiz)
 
