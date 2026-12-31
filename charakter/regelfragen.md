@@ -3,8 +3,6 @@
 
 Vergleich mit D&D 5e (2014), Edition nicht bestätigt. Kampagnennotizen bleiben erhalten.
 
-- [ ] RK: 10 + 1 = 11; Leder ergibt 12, Kettenhemd 14.
-- [ ] Kettenhemd ist normalerweise mittelschwer; getragene Rüstung klären.
 - [ ] Handarmbrust normalerweise 1W6, leichte Armbrust 1W8.
 - [ ] Zwei bardische Zaubertricks angegeben, vier aufgelistet.
 - [ ] Zehn Zauber aufgelistet, normalerweise sechs bekannte auf Stufe 3.
