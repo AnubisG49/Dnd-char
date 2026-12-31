@@ -3,7 +3,7 @@
 
 ## Waffen und Rüstung
 - Lederrüstung (leicht)
-- Handarmbrust / Miniarmbrust (1W8 laut Notiz)
+- Miniarmbrust (1W8 Schaden laut Kampagnennotiz)
 
 Siehe [Regelfragen](regelfragen.md).
 
